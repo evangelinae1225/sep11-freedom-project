@@ -53,7 +53,6 @@ Lesson Three: Setting up firebase
 
 Lesson Four: Firestore Setup & Fetching Data
 
-
 - I created a Firestore Database 
 - Created a collection in the Firestore Databse
     - created documents in that collection
@@ -61,7 +60,37 @@ Lesson Four: Firestore Setup & Fetching Data
             - in the videos example we used the title of a book or author
         - you can also say the datatype of something like if it is a string or boealn
         - Create Document ID's (might be helpful for remebering the charachters each person gets)
-        
+- Back to coding and not setting up:
+    - imported fire store function so we can see it in the front end        
+    - you will always write `get` then whatever service you need for example `getFirestore` 
+    - `const db = getFirestore()` db represents database, and if we want to get data we use this constant 
+    - `const colRef = collection(db, 'books')` I imported the collection, and pulled the specific database I need which I called "books" 
+    - we got data from doc and pushed it into array
+    
+Before: I had this code where I checked the console for data it was messy and didn't show what i needed 
+
+``` js
+getDocs(colRef)
+  .then((snapshot) => {
+    console.log(snapshot.docs)
+  } )
+
+```
+
+After: I made it specifc so it gets the document and Id and makes it look cleaner, here is code: 
+
+``` js
+
+getDocs(colRef)
+  .then((snapshot) => {
+    let books = [] // adds new object to the books array
+    snapshot.docs.forEach((doc) => {
+      books.push({...doc.data(), id: doc.id}) // get data and id
+    })
+    console.log(books)
+  } )
+
+``` 
 
 
 
