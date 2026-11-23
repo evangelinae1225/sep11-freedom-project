@@ -49,9 +49,19 @@ Lesson Three: Setting up firebase
 ### 11/16/2026 
 - I figured out a way to add a github repository, within a reposiory. I used github submodules! So now it is easier for people to find where I tinker! It is [here](https://github.com/evangelinae1225/firebase-tinker1/tree/e6b07c0bdfca45a2873885a69d66783564ef4b77/firebase-tinker)
 
+### 11/22/2026 
+
+Lesson Four: Firestore Setup & Fetching Data
 
 
-
+- I created a Firestore Database 
+- Created a collection in the Firestore Databse
+    - created documents in that collection
+        - a property is a field
+            - in the videos example we used the title of a book or author
+        - you can also say the datatype of something like if it is a string or boealn
+        - Create Document ID's (might be helpful for remebering the charachters each person gets)
+        
 
 
 
