@@ -67,34 +67,34 @@ Lesson Four: Firestore Setup & Fetching Data
     - `const colRef = collection(db, 'books')`: I imported the collection and pulled the specific database I need, which I called "books" 
     - We got data from the doc and pushed it into an array
     
-Before: I had this code where I checked the console for data. It was messy and didn't show what I needed: 
-
-``` js
-getDocs(colRef)
-  .then((snapshot) => {
-    console.log(snapshot.docs)
-  } )
-
-```
- <img src="images/firebase_console_image_before.PNG">
-
-After: I made it specific so it gets the document and ID and makes it look cleaner. Here is the code: 
-
-``` js
-
-getDocs(colRef)
-  .then((snapshot) => {
-    let books = [] // adds new object to the books array
-    snapshot.docs.forEach((doc) => {
-      books.push({...doc.data(), id: doc.id}) // get data and id
-    })
-    console.log(books)
-  } )
-
-``` 
-<img src="images/firebase_console_image.PNG" >
-
-
+    Before: I had this code where I checked the console for data. It was messy and didn't show what I needed: 
+    
+    ``` js
+    getDocs(colRef)
+      .then((snapshot) => {
+        console.log(snapshot.docs)
+      } )
+    
+    ```
+     <img src="images/firebase_console_image_before.PNG">
+    
+    After: I made it specific so it gets the document and ID and makes it look cleaner. Here is the code: 
+    
+    ``` js
+    
+    getDocs(colRef)
+      .then((snapshot) => {
+        let books = [] // adds new object to the books array
+        snapshot.docs.forEach((doc) => {
+          books.push({...doc.data(), id: doc.id}) // get data and id
+        })
+        console.log(books)
+      } )
+    
+    ``` 
+    <img src="images/firebase_console_image.PNG" >
+    
+    
 
 
 <!-- 
