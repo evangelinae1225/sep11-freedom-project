@@ -67,7 +67,7 @@ Lesson Four: Firestore Setup & Fetching Data
     - `const colRef = collection(db, 'books')` I imported the collection, and pulled the specific database I need which I called "books" 
     - we got data from doc and pushed it into array
     
-Before: I had this code where I checked the console for data it was messy and didn't show what i needed 
+Before: I had this code where I checked the console for data it was messy and didn't show what i needed: 
 
 ``` js
 getDocs(colRef)
@@ -76,6 +76,7 @@ getDocs(colRef)
   } )
 
 ```
+ <img src="images/firebase_console_image_before.PNG">
 
 After: I made it specifc so it gets the document and Id and makes it look cleaner, here is code: 
 
@@ -91,7 +92,7 @@ getDocs(colRef)
   } )
 
 ``` 
-
+<img src="images/firebase_console_image.PNG" >
 
 
 
