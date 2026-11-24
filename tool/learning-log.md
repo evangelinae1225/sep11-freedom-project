@@ -93,7 +93,12 @@ Lesson Four: Firestore Setup & Fetching Data
     
     ``` 
     <img src="images/firebase_console_image.PNG" >
-    
+
+
+  ### 11/23/2026
+
+  - Added Firebase and Anime.js to [main project](https://github.com/evangelinae1225/sep11-freedom-project-app)
+  - I made sure the node modules were hidden from GitHub
     
 
 
