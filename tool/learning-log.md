@@ -95,7 +95,9 @@ getDocs(colRef)
 <img src="images/firebase_console_image.PNG" >
 
 
+### 11/23/2026
 
+- Combined AnimeJs and Firebase in the main app
 
 <!-- 
 * Links you used today (websites, videos, etc)
