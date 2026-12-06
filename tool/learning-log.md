@@ -100,16 +100,78 @@ Lesson Four: Firestore Setup & Fetching Data
   - Added Firebase and Anime.js to [main project](https://github.com/evangelinae1225/sep11-freedom-project-app)
   - I made sure the node modules were hidden from GitHub
 
-
+December: 
 ---
 
   ### 12/06/2026
 Lesson 5: Adding & Deleting Documents
 
 - Before I can code a function related to adding and deleting documents, I first had to create a front end. So I had to use my knowledge of HTML
-- I used the code below to create buttons:
+- I used the code below to create a form that asks users for input:
 
+``` html 
+  <form class="add">
+      <label for="title">Title:</label>
+      <input type="text" name= "title" required> 
+      <br>
+      <br>
+      <label for = "author">Author:</label>
+      <input type="text" name= "author" required> 
+      <br>
+      <br>
+      <button>add a new book</button>
+  </form>
 
+  <br>
+  <br>
+
+  <form class="delete">
+    <label for="id">Document id:</label>
+    <input type="text" name= "id" required> 
+    <br>
+      <br>
+    <button>delete a book</button>
+  </form>
+
+``` 
+
+- Here is how the front end turned out: 
+
+- <img src="images/making_buttons_firebase.PNG" width = 300px >
+
+- Then I had to write the actual Javascript code so it updates the documents in firebase. Below will be my code and also comments explaining what each part does: 
+
+``` js
+// adding documents
+
+const addBookForm = document.querySelector('.add') // stores the add form we made into a constant
+addBookForm.addEventListener('submit', (e) => { // fires function when form is submited
+  e.preventDefault()
+
+  addDoc(colRef, {  // first argument is collection which is stored in the 'colRef' const
+    title: addBookForm.title.value, // second argument we get the inputs from the form and value
+    author: addBookForm.author.value,})
+  .then(() => { // after form is completed, it resets it 
+    addBookForm.reset()
+  })
+})
+
+// deleting documents
+
+const deleteBookForm = document.querySelector('.delete') // stores the delete form we made into a constant
+deleteBookForm = document.addEventListener('submit', (e) => { // fires function when form is submited
+  e.preventDefault()
+
+  const docRef = doc(db, 'books', deleteBookForm.id.value) // the function searches the database, collection, and ID
+
+  deleteDoc(docRef)
+   .then(() => { // after form is completed, it resets it 
+    deleteBookForm.reset()
+  })
+})
+```
+
+- I am so happy my project actually does something now! 
 
 
 
