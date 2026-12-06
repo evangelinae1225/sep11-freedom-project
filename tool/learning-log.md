@@ -4,6 +4,7 @@
 
 ## Project: **Wishing Sim** 
 
+October: 
 ---
 
 ### 10/25/26:
@@ -24,6 +25,8 @@
         * Allows uploading and store user generated content like images, audio, and videos directly through client SDKs
 There are more, but these are the general ones.
 
+November: 
+---
 ### 11/02/2026:
 * I found a video playlist that will help me learn how to use Firebase, and I will actually follow what it has me to do, and here is the repo where each branch is one lesson on firebase so i can learn the basics!
     * [Youtube Playlist](https://www.youtube.com/watch?v=9zdvmgGsww0&list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb)
