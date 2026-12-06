@@ -101,15 +101,13 @@ Lesson Four: Firestore Setup & Fetching Data
   - I made sure the node modules were hidden from GitHub
 
 
+---
 
   ### 12/06/2026
+Lesson 5: Adding & Deleting Documents
 
-    Lesson 5: Adding & Deleting Documents
-
-- 
-
-
-
+- Before I can code a function related to adding and deleting documents, I first had to create a front end. So I had to use my knowledge of HTML
+- I used the code below to create buttons:
 
 
 
