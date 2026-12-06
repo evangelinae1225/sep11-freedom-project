@@ -6,7 +6,7 @@
 
 ---
 
-### 10/25/X26:
+### 10/25/26:
 * Today I mainly researched the [Firebase Website](https://firebase.google.com/) 
     
 * Firebase allows you to build, manage, and scale web and mobile applications
