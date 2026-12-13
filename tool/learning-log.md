@@ -181,7 +181,7 @@ deleteBookForm = document.addEventListener('submit', (e) => { // fires function 
 
 Lesson 6: Real Time Collection Data
 
-When I created a document, and deleted my document, I had to reload the page to see the updated collection of my documents. So the video taught me how to use the snapshot feature so I wont have to reloud the page. Here is my code and the comments say what it does!  
+When I created a document and deleted my document, I had to reload the page to see the updated collection of my documents. So the video taught me how to use the snapshot feature, so I won't have to reload the page. Here is my code, and the comments say what it does!  
 
 ``` js
 onSnapshot(colRef, (snapshot) => { // Runs once first, then runs everytime there is change and send new snapshot
@@ -195,11 +195,11 @@ onSnapshot(colRef, (snapshot) => { // Runs once first, then runs everytime there
 
 Lesson 7: Firestore Queries 
 
-- Before I even started coding, I wanted to know what is a Query because I was genuinly confused.
+- Before I even started coding, I wanted to know what a query is because I was genuinely confused.
   - A Query is when you request information from a database 
-  - Fire Base Query helps filter and sort data, and then fetch it from the Database 
+  - A Firebase Query helps filter and sort data, and then fetch it from the Database 
 
-- Now that I understand what i am going to do, I followed the videos instructions: 
+- Now that I understand what I am going to do, I followed the video's instructions: 
 
 Here is how I wrote the query: 
 
@@ -208,7 +208,7 @@ Here is how I wrote the query:
 const q = query(colRef, where("author", "==", "muneyuki kaneshiro")) // says search in specific collection & `where` helps sort out info like by a specific author(example: muneyuki kaneshiro)
 
 ```
-That specifc query is telling me to only show books whos author is muneyuki kaneshiro. So before it showed: 
+That specific query is telling me to only show books whose author is Muneyuki Kaneshiro. So before it showed: 
 
 ``` 
 (4) [{…}, {…}, {…}, {…}]
