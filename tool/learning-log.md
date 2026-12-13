@@ -191,12 +191,43 @@ onSnapshot(colRef, (snapshot) => { // Runs once first, then runs everytime there
   })
   console.log(books)
 }) 
- 
+```
 
+Lesson 7: Firestore Queries 
+
+- Before I even started coding, I wanted to know what is a Query because I was genuinly confused.
+  - A Query is when you request information from a database 
+  - Fire Base Query helps filter and sort data, and then fetch it from the Database 
+
+- Now that I understand what i am going to do, I followed the videos instructions: 
+
+Here is how I wrote the query: 
+
+``` js 
+// queries 
+const q = query(colRef, where("author", "==", "muneyuki kaneshiro")) // says search in specific collection & `where` helps sort out info like by a specific author(example: muneyuki kaneshiro)
+
+```
+That specifc query is telling me to only show books whos author is muneyuki kaneshiro. So before it showed: 
+
+``` 
+(4) [{…}, {…}, {…}, {…}]
+0: {author: 'hajime komoto', title: 'mashle', id: '1RLuA2QlSwsm506UzTe3'}
+1: {author: 'muneyuki kaneshiro', title: 'Bluelock: Episode Nagi', id: '1kUWRKBxW2sP593supfg'}
+2: {author: 'muneyuki kaneshiro', title: 'bluelock', id: '1nzfc0CFLw0dkUmURlKw'}
+3: {author: 'tatsuki fujimoto', title: 'chainsaw man', id: 'VfeyVANbdU6jLEDDHyHU'}
+length: 4
 
 ```
 
+and now it shows: 
 
+``` 
+(2) [{…}, {…}]
+0: {title: 'Bluelock: Episode Nagi', author: 'muneyuki kaneshiro', id: '1kUWRKBxW2sP593supfg'}
+1: {author: 'muneyuki kaneshiro', title: 'bluelock', id: '1nzfc0CFLw0dkUmURlKw'}
+length: 2
+```
 
 
 
