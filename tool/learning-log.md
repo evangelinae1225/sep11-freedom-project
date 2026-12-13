@@ -181,7 +181,20 @@ deleteBookForm = document.addEventListener('submit', (e) => { // fires function 
 
 Lesson 6: Real Time Collection Data
 
+When I created a document, and deleted my document, I had to reload the page to see the updated collection of my documents. So the video taught me how to use the snapshot feature so I wont have to reloud the page. Here is my code and the comments say what it does!  
 
+``` js
+onSnapshot(colRef, (snapshot) => { // Runs once first, then runs everytime there is change and send new snapshot
+  let books = [] // adds new object to the books array
+  snapshot.docs.forEach((doc) => { 
+  books.push({...doc.data(), id: doc.id}) // get data and id
+  })
+  console.log(books)
+}) 
+ 
+
+
+```
 
 
 
