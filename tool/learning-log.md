@@ -208,7 +208,7 @@ Here is how I wrote the query:
 const q = query(colRef, where("author", "==", "muneyuki kaneshiro")) // says search in specific collection & `where` helps sort out info like by a specific author(example: muneyuki kaneshiro)
 
 ```
-That specific query is telling me to only show books whose author is Muneyuki Kaneshiro. So before it showed: 
+That specific query is telling me to only show books whose author is Muneyuki Kaneshiro. So before, the console showed: 
 
 ``` 
 (4) [{…}, {…}, {…}, {…}]
