@@ -174,6 +174,11 @@ deleteBookForm = document.addEventListener('submit', (e) => { // fires function 
 - I am so happy my project actually does something now! 
 
 
+### 12/12/2026
+
+Lesson 6: Real Time Collection Data
+
+
 
 
 
