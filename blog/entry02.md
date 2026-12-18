@@ -25,6 +25,7 @@ was watching on learning Firebase so I can try experimenting on my actual projec
 
 
 ## Engineering Design Process
+I am still on the first step of the engineering design process because I haven't done much research on the issue that I have been making. So far I've been mostly learning my tool, so that by the end of the year, I have a general understanding of it. The next step for me, would be to do more research on gambling addictions, and also implement the information I learned to create a better website to solve this issue. 
 
 
 
