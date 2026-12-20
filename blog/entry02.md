@@ -5,7 +5,7 @@
 
 ### How I was Learning FireBase: 
 
- I was learning firebase through a [Youtube Playlist](https://www.youtube.com/watch?v=9zdvmgGsww0list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb) made by **Net Ninja**. Throughout these past couple weeks, i've been learning how to connect the frontend and backend using firebase with generally simple code. I learned how to add documents from my website and also delete them. Here the example of the code below: 
+ I was learning [Firebase](https://firebase.google.com/) through a [Youtube Playlist](https://www.youtube.com/watch?v=9zdvmgGsww0list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb) made by **Net Ninja**. Throughout these past couple weeks, i've been learning how to connect the frontend and backend using firebase with generally simple code. I learned how to add documents from my website and also delete them. Here the example of the code below: 
 
  ``` js
 
