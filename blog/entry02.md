@@ -60,12 +60,11 @@ This will be useful If i want to track live updates within the game in general. 
 
 ### My Freedom Project Goal over break: 
 
-My freedom project goal over the break is to complete the playlist I
-was watching on learning Firebase so I can try experimenting on my actual project. Since I have a couple videos left, during the break, I will have time to complete them. So, I would have general understanding of how to use firebase and how to implement what I learned. I want to create a collection, and each document would be the charachters that are going to be in the game. As well, I might work more on charachter design, so my partner and I would have something to work with. 
+My freedom project goal over the break is to complete the playlist I was watching on learning Firebase so I can try experimenting on my actual project. Since I have a couple videos left, during the break, I will have time to complete them. So when I finish the playlist, I will have general understanding of how to use firebase and how to implement what I learned. With what I already know, I have an idea where I want to create a collection, and each document would be the charachters that are going to be in the game. As well, I might work more on character design, so my partner and I would have something to work with. 
 
 
 ## Engineering Design Process
-I am still on the first step of the engineering design process because I haven't done much research on the issue that I have been making. So far I've been mostly learning my tool, so that by the end of the year, I have a general understanding of it. The next step for me, would be to do more research on gambling addictions, and also implement the information I learned to create a better website to solve this issue. 
+I am still on the first step of the engineering design process because I haven't done much research on the issue that I have been making. So far I've been mostly learning my tool, so that by the end of the year, I have a general understanding of it. The next step for me, would be to do more research on gambling addictions and also implement the information I learned to create a better website to solve this issue. The main reason for this game is to give users the excitement of gambling, without wasting any actual money, which will do less harm in the long run. 
 
 
 
