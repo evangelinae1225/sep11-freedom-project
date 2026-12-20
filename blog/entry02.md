@@ -9,15 +9,55 @@
 
  ``` js
 
- // insert code here later
+ 
+// adding documents
+
+const addBookForm = document.querySelector('.add') // stores the add form we made into a constant
+addBookForm.addEventListener('submit', (e) => { // fires function when form is submited
+  e.preventDefault()
+
+  addDoc(colRef, {  // first argument is collection which is stored in the 'colRef' const
+    title: addBookForm.title.value, // second argument we get the inputs from the form and value
+    author: addBookForm.author.value,})
+  .then(() => { // after form is completed, it resets it 
+    addBookForm.reset()
+  })
+})
+
+
+// deleting documents
+
+const deleteBookForm = document.querySelector('.delete') // stores the delete form we made into a constant
+deleteBookForm = document.addEventListener('submit', (e) => { // fires function when form is submited
+  e.preventDefault()
+
+  const docRef = doc(db, 'books', deleteBookForm.id.value) // the function searches the database, collection, and ID
+
+  deleteDoc(docRef)
+   .then(() => { // after form is completed, it resets it 
+    deleteBookForm.reset()
+  })
+})
+ 
 
  ```
 
-As well, I also written code where I get information about my collection when it is changed, without needing to reload my website. The example of the code below: 
+Above is my code, and there are comments explaining what each part is doing, so in the future, when I want to implement this code in my project, I understand what to use. 
+As well, I also wrote code where I get information about my collection when it is changed, without needing to reload my website. The example of the code below: 
 
 ``` js 
-// inster code here later
+// real time collection data
+onSnapshot(q, (snapshot) => { // Runs once first, then runs every time there is a change and sends a new snapshot
+  let books = [] // adds new object to the books array
+  snapshot.docs.forEach((doc) => { 
+  books.push({...doc.data(), id: doc.id}) // get data and id
+  })
+  console.log(books)
+}) 
 ```
+
+This will be useful If i want to track live updates within the game in general, when I am "pulling" for characters. I can use this code to show the user the history of which charachter they recieved. 
+
 ### My Freedom Project Goal over break: 
 
 My freedom project goal over the break is to complete the playlist I
