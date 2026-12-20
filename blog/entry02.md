@@ -64,7 +64,7 @@ My freedom project goal over the break is to complete the playlist I was watchin
 
 
 ## Engineering Design Process
-I am still on the first step of the engineering design process because I haven't done much research on the issue that I have been making. So far I've been mostly learning my tool, so that by the end of the year, I have a general understanding of it. The next step for me, would be to do more research on gambling addictions and also implement the information I learned to create a better website to solve this issue. The main reason for this game is to give users the excitement of gambling, without wasting any actual money, which will do less harm in the long run. 
+I am still on the first step of the engineering design process because I haven't done much research on the issue that I have been making my project for. So far I've been mostly learning my tool, so that by the end of the year, I have a general understanding of it. The next step for me, would be to do more research on gambling addictions and also implement the information I learned to create a better website to solve this issue. The main reason for this game is to give users the excitement of gambling, without wasting any actual money, which will do less harm in the long run. 
 
 
 
