@@ -71,13 +71,15 @@ I am still on the first step of the engineering design process because I haven't
 
 ## Skills
 
-### skill
+### Communication 
+
+One Skill I learned throughout this time was communication. Despite not directly working on the project, my partner and I communicated about what have we learned with our tools and how we can use the knowledge we gained. For example, my partner explained how she is learning how to do the animation of when you recieve a charachter, and what can she do to make our ideas a reality. I explain how I can use firbase to help users see what characters they received through collections. We also had to communicate the due dates for designs of charachters so we can stay on track and have charachters to work with while programming the actual freedom project. 
 
 
 
+### Creativity 
 
-
-### skill
+Another skill I learned is creativity. For the game, I had to think of charachters design for 2 charachters of the four my partner and I wanted to create. For each charachter I had to make them have unique features but also fit the personality. We wanted to have charachters based of playing cards. I recieved the suits of Diamonds and Clubs. So I had to imagine these suits as human beings. For clubs, my character looks similar to a lepercon since clubs remind me of clovers. As well, we are trying to make the charachters magic looking. For diamonds, I made my charachter look sharp, and even have a sword as a weapon because diamonds have sharp edges. As well, I gave her a light blue and white color scheme because those are the general colors, natual diamonds are assoisiated with in drawings.  
 
 
 
