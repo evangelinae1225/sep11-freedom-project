@@ -56,7 +56,7 @@ onSnapshot(q, (snapshot) => { // Runs once first, then runs every time there is 
 }) 
 ```
 
-This will be useful If i want to track live updates within the game in general, when I am "pulling" for characters. I can use this code to show the user the history of which charachter they recieved. 
+This will be useful If i want to track live updates within the game in general. This means I can use this code to show the user the history of which charachter they recieved. 
 
 ### My Freedom Project Goal over break: 
 
